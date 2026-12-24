@@ -29,8 +29,7 @@ QuizMaster is an interactive Android Quiz Application developed using Java and X
 
 1. Clone this repository:
 
-   ```bash
-  git clone https://github.com/govindmaurya541/QuizMaster.git
+   ```git clone https://github.com/govindmaurya541/QuizMaster.git
    ```
 
 2. Open the project in Android Studio.
