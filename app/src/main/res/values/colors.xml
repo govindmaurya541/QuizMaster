@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#7C3AED</color>
+    <color name="primary_dark">#5B21B6</color>
+    <color name="background">#0F172A</color>
+    <color name="card">#1E293B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#94A3B8</color>
+    <color name="green">#22C55E</color>
+    <color name="red">#EF4444</color>
+    <color name="option">#263449</color>
+</resources>
